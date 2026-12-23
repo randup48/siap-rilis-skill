@@ -20,3 +20,5 @@ node scripts/smoke.mjs <url>
 ```
 
 Bagian dari satu keluarga: product-design → identitas-brand → spek-fitur → angular-rapi → copywriter-human → ui-polish → uji-alur → siap-rilis, dan bedah-bug kapan saja.
+
+Sumber tiap aturan dan kekuatan buktinya ada di [reference/dasar.md](reference/dasar.md).
